@@ -1,0 +1,17 @@
+# biblio-stat 配置（相对路径以本文件所在目录为基准；全部可省略，默认同级布局）
+# base_dir: ..                      # 数据工作区（默认=本目录的上级）
+# literature_dir: ../年度综合文献库（人工）
+# roster_path:    ../名单参照/全校名单.xlsx
+# reference_raw_dir: ../分类标准参照
+# data_reference_dir: ./data_reference
+# output_dir: ./output
+# history_dir: ../历史数据
+
+# 发表时间窗口（含端点）
+window_start: 2025-11-01
+window_end: 2026-10-31
+
+# 口径开关
+keep_imprecise_dates: true     # 年/月粒度记录保留并进入补充时间表
+strict_first_affil: true       # true=仅第一作者第一署名单位为我校；false=任一单位含我校即保留
+fuzzy_journal_threshold: 0.86  # 刊名模糊匹配阈值（仅用于标注审计；定级用严格匹配）

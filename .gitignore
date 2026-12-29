@@ -1,0 +1,18 @@
+# 人员与参照数据（许可/隐私原因不入库，本地自备）
+auto_retrieve/assets/roster.csv
+data_reference/*.xlsx
+
+# 真实运行产物
+output/
+历史数据/
+*.log
+
+# 构建产物
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+
+# 工作区备份
+backup_*/
